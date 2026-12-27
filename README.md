@@ -46,6 +46,7 @@ The dataset contains 3,900 customer records and 19 columns, including demographi
 
 - `customer_shopping_behavior.csv.csv` — original dataset before cleaning
 - `customer.csv` — cleaned and transformed dataset used for analysis
+- `Customer_Shopping_Behavior_Analysis.ipynb` — Python notebook for data cleaning and transformation in Google Colab
 - `customer_behavior_sql_analysis.sql` — SQL queries for the 10 business questions
 - `customer_behavior_dashboard.pbix` — Power BI dashboard
 - `Screenshot 2026-12-27 222928.png` — Power BI dashboard screenshot
