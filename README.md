@@ -2,10 +2,6 @@
 
 An end-to-end data analysis project using Python, PostgreSQL and Power BI to understand customer shopping behavior and identify opportunities to improve sales, customer satisfaction, loyalty, engagement, marketing and product strategy.
 
-## Dashboard
-
-![Customer Behavior Dashboard](dashboard/customer_behavior_dashboard.png)
-
 ## Tools Used
 
 - Python and pandas in Google Colab for data preparation
@@ -42,24 +38,15 @@ The dataset contains 3,900 customer records and 19 columns, including demographi
 8. **Investigate the female customer opportunity.** Female customers are only 1,248 of 3,900 customers but spend slightly more on average than male customers ($60.25 vs $59.54). Test female-focused acquisition and product campaigns instead of assuming male customers are more valuable.
 9. **Use shipping offers carefully.** Express customers spend $60.48 on average versus $58.46 for Standard, but the difference is small. Test free or discounted Express shipping for loyal and high-value customers and measure whether basket size increases enough to cover delivery costs.
 
-## Project Structure
+## Project Files
 
-```text
-Customer_Shopping_Behavior_Analysis/
-├── dashboard/
-│   ├── customer_behavior_dashboard.pbix
-│   └── customer_behavior_dashboard.png
-├── data/
-│   └── customer.csv
-├── docs/
-│   ├── Business_Problem_Document.pdf
-│   └── Customer_Behavior_Analysis_Summary.pdf
-├── presentation/
-│   └── Customer_Behavior_Analysis_Presentation.pptx
-├── sql/
-│   └── customer_analysis.sql
-└── README.md
-```
+- `customer_shopping_behavior.csv.csv` — original dataset before cleaning
+- `customer.csv` — cleaned and transformed dataset used for analysis
+- `customer_behavior_sql_analysis.sql` — SQL queries for the 10 business questions
+- `customer_behavior_dashboard.pbix` — Power BI dashboard
+- `customer-behaviour-analysis-summary.pdf` — final analysis summary and business recommendations
+- `customer-behaviour-customer-behavior-presentation.pptx` — business presentation
+- `Business Problem  Document.pdf` — original business problem document
 
 ## SQL Analysis
 
