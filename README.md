@@ -2,6 +2,10 @@
 
 An end-to-end data analysis project using Python, PostgreSQL and Power BI to understand customer shopping behavior and identify opportunities to improve sales, customer satisfaction, loyalty, engagement, marketing and product strategy.
 
+## Dashboard
+
+![Customer Behavior Dashboard](Screenshot%202026-12-27%20222928.png)
+
 ## Tools Used
 
 - Python and pandas in Google Colab for data preparation
@@ -44,6 +48,7 @@ The dataset contains 3,900 customer records and 19 columns, including demographi
 - `customer.csv` — cleaned and transformed dataset used for analysis
 - `customer_behavior_sql_analysis.sql` — SQL queries for the 10 business questions
 - `customer_behavior_dashboard.pbix` — Power BI dashboard
+- `Screenshot 2026-12-27 222928.png` — Power BI dashboard screenshot
 - `customer-behaviour-analysis-summary.pdf` — final analysis summary and business recommendations
 - `customer-behaviour-customer-behavior-presentation.pptx` — business presentation
 - `Business Problem  Document.pdf` — original business problem document
