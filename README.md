@@ -44,7 +44,7 @@ The dataset contains 3,900 customer records and 19 columns, including demographi
 
 ## Project Files
 
-- `customer_shopping_behavior.csv.csv` — original dataset before cleaning
+- `customer_shopping_behavior_original.csv` — original dataset before cleaning
 - `customer.csv` — cleaned and transformed dataset used for analysis
 - `Customer_Shopping_Behavior_Analysis.ipynb` — Python notebook for data cleaning and transformation in Google Colab
 - `customer_behavior_sql_analysis.sql` — SQL queries for the 10 business questions
